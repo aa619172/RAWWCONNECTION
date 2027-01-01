@@ -1,0 +1,11 @@
+{
+  "description": "Explore the RawwConnectionBeatz beat catalog, Raw Energy streetwear collection, and music production services.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "RawwConnectionBeatz \u2014 Where raw energy becomes sound"
+}
